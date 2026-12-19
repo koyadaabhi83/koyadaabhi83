@@ -1,12 +1,9 @@
+Hi , I'm Abhishek
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0969DA,100:00C6FF&height=180&section=header&text=ABHISHEK%20KOYADA&fontSize=45&fontColor=ffffff&fontAlignY=40&desc=AI%20%26%20ML%20Enthusiast%20%7C%20Developer&descAlignY=65&descSize=18" width="100%" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0052CC,50:007BFF,100:00CFFF&height=180&section=header&text=ABHISHEK%20KOYADA&fontSize=42&fontColor=FFFFFF&animation=fadeIn&desc=AI%20%26%20ML%20%7C%20PYTHON%20%7C%20MACHINE%20LEARNING%20%7C%20WEB%20DEVELOPMENT&descSize=13&descAlignY=70"/>
 
 </div>
-<p align="center">
-  <img src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif"
-       width="400" alt="Developer coding animation">
-</p>
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=36BCF7&center=true&vCenter=true&width=650&lines=Building+AI-powered+applications;Python+%7C+Node.js+%7C+Machine+Learning;Exploring+LLMs%2C+RAG+%26+Generative+AI" alt="Typing introduction" /><p>
   <img src="https://komarev.com/ghpvc/?username=YOUR_GITHUB_USERNAME&label=Profile%20views&color=0e75b6&style=for-the-badge" alt="Profile views" />
