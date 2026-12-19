@@ -1,6 +1,8 @@
-Hi, I'm Abhishek 👋
+<div align="center">
 
-AI Engineer | Python Developer | Node.js Developer
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0969DA,100:00C6FF&height=180&section=header&text=ABHISHEK%20KOYADA&fontSize=45&fontColor=ffffff&fontAlignY=40&desc=AI%20%26%20ML%20Enthusiast%20%7C%20Developer&descAlignY=65&descSize=18" width="100%" />
+
+</div>
 <p align="center">
   <img src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif"
        width="400" alt="Developer coding animation">
